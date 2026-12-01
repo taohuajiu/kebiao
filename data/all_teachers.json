@@ -982,10 +982,6 @@
        "course": "高二数学班-A1"
       },
       {
-       "time": "13:30-15:30",
-       "course": "唐莎"
-      },
-      {
        "time": "15:30-17:30",
        "course": "高一数学班-B1"
       },
@@ -4374,7 +4370,7 @@
      "classes": [
       {
        "time": "10:10-12:10",
-       "course": "高三综合班18点"
+       "course": "高三综合班"
       }
      ]
     },
@@ -5772,9 +5768,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-01 12:37",
+ "generatedAt": "2026-12-01 19:02",
  "generatedDate": "2026-12-01",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 18,
- "lessonCount": 701
+ "lessonCount": 700
 }

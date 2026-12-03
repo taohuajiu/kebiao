@@ -5277,13 +5277,13 @@
      ]
     },
     {
-     "date": "2026-12-03",
-     "dateLabel": "12月3日",
-     "weekday": "星期四",
+     "date": "2026-12-02",
+     "dateLabel": "12月2日",
+     "weekday": "星期三",
      "classes": [
       {
-       "time": "10:10-12:10",
-       "course": "黄锴九点"
+       "time": "15:30-17:30",
+       "course": "黄锴"
       }
      ]
     },
@@ -5768,7 +5768,7 @@
    ]
   }
  },
- "generatedAt": "2026-12-03 12:00",
+ "generatedAt": "2026-12-03 22:01",
  "generatedDate": "2026-12-03",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 18,

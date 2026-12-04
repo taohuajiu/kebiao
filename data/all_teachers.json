@@ -2305,8 +2305,16 @@
      "weekday": "星期六",
      "classes": [
       {
+       "time": "10:10-12:10",
+       "course": "黄以馨T"
+      },
+      {
        "time": "13:30-15:30",
        "course": "九年级数学-B1"
+      },
+      {
+       "time": "15:30-17:30",
+       "course": "张俊峰T"
       }
      ]
     },
@@ -2783,6 +2791,17 @@
      ]
     },
     {
+     "date": "2026-12-05",
+     "dateLabel": "12月5日",
+     "weekday": "星期六",
+     "classes": [
+      {
+       "time": "15:30-17:30",
+       "course": "邱志越T"
+      }
+     ]
+    },
+    {
      "date": "2026-12-06",
      "dateLabel": "12月6日",
      "weekday": "星期日",
@@ -2856,6 +2875,22 @@
       {
        "time": "13:30-15:30",
        "course": "李彦澈"
+      }
+     ]
+    }
+   ]
+  },
+  "夏明彗": {
+   "sheet": "数学",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "dateLabel": "12月6日",
+     "weekday": "星期日",
+     "classes": [
+      {
+       "time": "8:00-10:00",
+       "course": "赵思齐T"
       }
      ]
     }
@@ -3941,6 +3976,14 @@
      "dateLabel": "12月5日",
      "weekday": "星期六",
      "classes": [
+      {
+       "time": "8:00-10:00",
+       "course": "张杰睿T"
+      },
+      {
+       "time": "10:10-12:10",
+       "course": "张俊峰T"
+      },
       {
        "time": "13:30-15:30",
        "course": "陈徐思悦"
@@ -5764,9 +5807,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-04 12:56",
+ "generatedAt": "2026-12-04 19:09",
  "generatedDate": "2026-12-04",
  "source": "金山文档 · 26年度上学期课表",
- "teacherCount": 18,
- "lessonCount": 699
+ "teacherCount": 19,
+ "lessonCount": 705
 }

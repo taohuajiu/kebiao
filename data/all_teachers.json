@@ -651,6 +651,22 @@
     }
    ]
   },
+  "刘梅": {
+   "sheet": "语文",
+   "days": [
+    {
+     "date": "2026-12-09",
+     "dateLabel": "12月9日",
+     "weekday": "星期三",
+     "classes": [
+      {
+       "time": "19:30-21:30",
+       "course": "杜欣泽"
+      }
+     ]
+    }
+   ]
+  },
   "段锋杰": {
    "sheet": "数学",
    "days": [
@@ -5778,9 +5794,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-08 15:48",
+ "generatedAt": "2026-12-08 22:01",
  "generatedDate": "2026-12-08",
  "source": "金山文档 · 26年度上学期课表",
- "teacherCount": 19,
- "lessonCount": 710
+ "teacherCount": 20,
+ "lessonCount": 711
 }

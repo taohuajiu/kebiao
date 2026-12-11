@@ -4015,6 +4015,10 @@
      "weekday": "星期六",
      "classes": [
       {
+       "time": "10:10-12:10",
+       "course": "严蓉涵T"
+      },
+      {
        "time": "13:30-15:30",
        "course": "陈徐思悦"
       },
@@ -5831,9 +5835,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-11 06:30",
+ "generatedAt": "2026-12-11 12:00",
  "generatedDate": "2026-12-11",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 20,
- "lessonCount": 715
+ "lessonCount": 716
 }

@@ -1010,6 +1010,10 @@
        "course": "陈柯澔"
       },
       {
+       "time": "13:30-15:30",
+       "course": "吴子墨"
+      },
+      {
        "time": "15:30-17:30",
        "course": "赵誉超"
       }
@@ -6089,9 +6093,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-14 12:56",
+ "generatedAt": "2026-12-14 18:04",
  "generatedDate": "2026-12-14",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 20,
- "lessonCount": 741
+ "lessonCount": 742
 }

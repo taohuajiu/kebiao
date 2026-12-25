@@ -1085,10 +1085,6 @@
      "weekday": "星期五",
      "classes": [
       {
-       "time": "13:30-15:30",
-       "course": "黄楷"
-      },
-      {
        "time": "15:30-17:30",
        "course": "陈柯澔"
       },
@@ -5928,9 +5924,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-25 10:41",
+ "generatedAt": "2026-12-25 12:00",
  "generatedDate": "2026-12-25",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 8,
- "lessonCount": 833
+ "lessonCount": 832
 }

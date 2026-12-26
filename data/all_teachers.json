@@ -1100,10 +1100,6 @@
      "weekday": "星期六",
      "classes": [
       {
-       "time": "8:00-10:00",
-       "course": "黄楷"
-      },
-      {
        "time": "10:10-12:10",
        "course": "高二数学班-A1"
       },
@@ -5924,9 +5920,9 @@
    ]
   }
  },
- "generatedAt": "2026-12-26 12:00",
+ "generatedAt": "2026-12-26 18:47",
  "generatedDate": "2026-12-26",
  "source": "金山文档 · 26年度上学期课表",
  "teacherCount": 8,
- "lessonCount": 832
+ "lessonCount": 831
 }
